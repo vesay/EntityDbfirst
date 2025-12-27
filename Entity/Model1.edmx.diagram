@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="bd7ac05b8e1f4e0daba79e64b233aa6e" Name="Diagram1">
+        <EntityTypeShape EntityType="DbOgrenciSinavModel.TBLDERS" Width="1.5" PointX="0.75" PointY="1.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbOgrenciSinavModel.TBLNOTLAR" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbOgrenciSinavModel.TBLOGRENCI" Width="1.5" PointX="0.625" PointY="4.125" IsExpanded="true" />
+        <AssociationConnector Association="DbOgrenciSinavModel.FK_TBLNOTLAR_TBLDERS" ManuallyRouted="false" />
+        <AssociationConnector Association="DbOgrenciSinavModel.FK_TBLNOTLAR_TBLOGRENCI" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="DbOgrenciSinavModel.TBL_KULUPLER" Width="1.5" PointX="3.375" PointY="4.75" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
